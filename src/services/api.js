@@ -1,7 +1,7 @@
  import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL:  "https://genomelab-backend-mbv6.onrender.com/api",
 });
 
 // Attach JWT automatically if you want
